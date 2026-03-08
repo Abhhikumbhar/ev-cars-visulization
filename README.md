@@ -56,8 +56,4 @@ project-folder/
       └── index.html
 ```
 
----
 
-## 👨‍💻 Author
-
-Omkar Chavan
