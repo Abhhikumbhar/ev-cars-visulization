@@ -19,7 +19,7 @@ The dashboard helps users understand EV trends, adoption, and data insights thro
 
 ## 🌐 Live Demo
 
-👉 https://sahilya108.github.io/electric-vehicle-visualization/
+👉 https://abhhikumbhar.github.io/ev-cars-visulization
 
 ---
 
